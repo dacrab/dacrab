@@ -84,6 +84,9 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 
 ### Pull Requests
 
+![](https://img.shields.io/badge/merged-5865F2?style=flat-square&labelColor=0d0d1a) **[fix(auth): replace Clerk with Neon Auth so sign-in works…](https://github.com/dacrab/feedbackflow-ai/pull/93)**\
+<sub>[dacrab/feedbackflow-ai](https://github.com/dacrab/feedbackflow-ai)</sub>
+
 ![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[launcher: remove the dev_offline developer option; the…](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/30)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
@@ -96,18 +99,15 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 ![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[launcher: also release the Linux build as an AppImage](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/26)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
-![](https://img.shields.io/badge/closed-555?style=flat-square&labelColor=0d0d1a) **[A failed Jam probe is written to the log, not dropped in…](https://github.com/kota-zo/Orpheon/pull/265)**\
-<sub>[kota-zo/Orpheon](https://github.com/kota-zo/Orpheon)</sub>
-
 ---
 
 ### Recently Starred
 
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,439-555?style=flat-square&labelColor=0d0d1a)
+**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,453-555?style=flat-square&labelColor=0d0d1a)
 
 Morphe Patches
 
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,213-555?style=flat-square&labelColor=0d0d1a)
+**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,219-555?style=flat-square&labelColor=0d0d1a)
 
 morphe patches for twitter and instagram
 
