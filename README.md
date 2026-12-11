@@ -103,15 +103,15 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 
 ### Recently Starred
 
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,529-555?style=flat-square&labelColor=0d0d1a)
+**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,541-555?style=flat-square&labelColor=0d0d1a)
 
 Morphe Patches
 
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,267-555?style=flat-square&labelColor=0d0d1a)
+**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,276-555?style=flat-square&labelColor=0d0d1a)
 
 morphe patches for twitter and instagram
 
-**[EbadShelby/dotfiles](https://github.com/EbadShelby/dotfiles)**&nbsp; ![](https://img.shields.io/badge/CSS-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--279-555?style=flat-square&labelColor=0d0d1a)
+**[EbadShelby/dotfiles](https://github.com/EbadShelby/dotfiles)**&nbsp; ![](https://img.shields.io/badge/CSS-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--278-555?style=flat-square&labelColor=0d0d1a)
 
 Fedora Workstation | Gnome & Niri setup🐧
 
@@ -119,6 +119,6 @@ Fedora Workstation | Gnome & Niri setup🐧
 
 THE MISSING BULK APP INSTALLER FOR LINUX
 
-**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,329-555?style=flat-square&labelColor=0d0d1a)
+**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,330-555?style=flat-square&labelColor=0d0d1a)
 
 A tool to convert a Wallpaper's color scheme / palette, OCR with VLM's…
