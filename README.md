@@ -10,7 +10,7 @@
 
 ### Stack
 
-<div align="center"><img src="https://skillicons.dev/icons?i=ts,kotlin,svelte,go,cs,css,unity,html" alt="Languages" /></div>
+<div align="center"><img src="https://skillicons.dev/icons?i=ts,kotlin,svelte,go,cs,css,unity,bash" alt="Languages" /></div>
 
 ---
 
@@ -84,6 +84,9 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 
 ### Pull Requests
 
+![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[Καθαρισμός κώδικα και μικρές διορθώσεις](https://github.com/iorii1/dotfiles/pull/1)**\
+<sub>[iorii1/dotfiles](https://github.com/iorii1/dotfiles)</sub>
+
 ![](https://img.shields.io/badge/merged-5865F2?style=flat-square&labelColor=0d0d1a) **[fix(auth): replace Clerk with Neon Auth so sign-in works…](https://github.com/dacrab/feedbackflow-ai/pull/93)**\
 <sub>[dacrab/feedbackflow-ai](https://github.com/dacrab/feedbackflow-ai)</sub>
 
@@ -96,22 +99,19 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 ![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[client: declare render-only dependencies where they are used](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/27)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
-![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[launcher: also release the Linux build as an AppImage](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/26)**\
-<sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
-
 ---
 
 ### Recently Starred
 
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,541-555?style=flat-square&labelColor=0d0d1a)
+**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,551-555?style=flat-square&labelColor=0d0d1a)
 
 Morphe Patches
 
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,276-555?style=flat-square&labelColor=0d0d1a)
+**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,289-555?style=flat-square&labelColor=0d0d1a)
 
 morphe patches for twitter and instagram
 
-**[EbadShelby/dotfiles](https://github.com/EbadShelby/dotfiles)**&nbsp; ![](https://img.shields.io/badge/CSS-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--278-555?style=flat-square&labelColor=0d0d1a)
+**[EbadShelby/dotfiles](https://github.com/EbadShelby/dotfiles)**&nbsp; ![](https://img.shields.io/badge/Python-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--278-555?style=flat-square&labelColor=0d0d1a)
 
 Fedora Workstation | Gnome & Niri setup🐧
 
@@ -119,6 +119,6 @@ Fedora Workstation | Gnome & Niri setup🐧
 
 THE MISSING BULK APP INSTALLER FOR LINUX
 
-**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,330-555?style=flat-square&labelColor=0d0d1a)
+**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,331-555?style=flat-square&labelColor=0d0d1a)
 
 A tool to convert a Wallpaper's color scheme / palette, OCR with VLM's…
