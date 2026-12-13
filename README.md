@@ -10,7 +10,7 @@
 
 ### Stack
 
-<div align="center"><img src="https://skillicons.dev/icons?i=ts,kotlin,svelte,go,cs,css,unity,bash" alt="Languages" /></div>
+<div align="center"><img src="https://skillicons.dev/icons?i=ts,svelte,kotlin,go,cs,css,unity,bash" alt="Languages" /></div>
 
 ---
 
@@ -90,24 +90,24 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 ![](https://img.shields.io/badge/merged-5865F2?style=flat-square&labelColor=0d0d1a) **[fix(auth): replace Clerk with Neon Auth so sign-in works…](https://github.com/dacrab/feedbackflow-ai/pull/93)**\
 <sub>[dacrab/feedbackflow-ai](https://github.com/dacrab/feedbackflow-ai)</sub>
 
-![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[launcher: remove the dev_offline developer option; the…](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/30)**\
+![](https://img.shields.io/badge/closed-555?style=flat-square&labelColor=0d0d1a) **[launcher: remove the dev_offline developer option; the…](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/30)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
-![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[docs: index the pages and scripts nothing linked](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/29)**\
+![](https://img.shields.io/badge/closed-555?style=flat-square&labelColor=0d0d1a) **[docs: index the pages and scripts nothing linked](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/29)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
-![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[client: declare render-only dependencies where they are used](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/27)**\
+![](https://img.shields.io/badge/closed-555?style=flat-square&labelColor=0d0d1a) **[client: declare render-only dependencies where they are used](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/27)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
 
 ---
 
 ### Recently Starred
 
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,551-555?style=flat-square&labelColor=0d0d1a)
+**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,570-555?style=flat-square&labelColor=0d0d1a)
 
 Morphe Patches
 
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,289-555?style=flat-square&labelColor=0d0d1a)
+**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,308-555?style=flat-square&labelColor=0d0d1a)
 
 morphe patches for twitter and instagram
 
@@ -115,7 +115,7 @@ morphe patches for twitter and instagram
 
 Fedora Workstation | Gnome & Niri setup🐧
 
-**[abusoww/tuxmate](https://github.com/abusoww/tuxmate)**&nbsp; ![](https://img.shields.io/badge/TypeScript-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--1,850-555?style=flat-square&labelColor=0d0d1a)
+**[abusoww/tuxmate](https://github.com/abusoww/tuxmate)**&nbsp; ![](https://img.shields.io/badge/TypeScript-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--1,851-555?style=flat-square&labelColor=0d0d1a)
 
 THE MISSING BULK APP INSTALLER FOR LINUX
 
