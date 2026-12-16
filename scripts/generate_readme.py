@@ -4,6 +4,7 @@ import json, os, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import URLError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 API = "https://api.github.com"
@@ -53,7 +54,8 @@ def cut(text: str, n: int) -> str:
 
 
 def badge(label: str, color: str) -> str:
-    return f"![](https://img.shields.io/badge/{label.replace(' ', '%20').replace('-', '--')}-{color}?style=flat-square&labelColor=0d0d1a)"
+    text = quote(label.replace(" ", "_").replace("-", "--"), safe="")
+    return f"![](https://img.shields.io/badge/{text}-{color}?style=flat-square&labelColor=0d0d1a)"
 
 
 def card(name: str, url: str, desc: str, lang: str = "", stars: int = 0,
