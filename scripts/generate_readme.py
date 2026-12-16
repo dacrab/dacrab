@@ -130,7 +130,9 @@ def recent_prs(username: str, token: str) -> str:
         repo = f"{parts[-2]}/{parts[-1]}"
         is_merged = bool(item.get("pull_request", {}).get("merged_at"))
         state = item.get("state", "open")
-        b = badge("merged", "5865F2") if is_merged else badge("open", "238636") if state == "open" else badge("closed", "555")
+        if state == "closed" and not is_merged:
+            continue
+        b = badge("merged", "5865F2") if is_merged else badge("open", "238636")
         lines.append(
             f'{b} **[{cut(item.get("title", "Untitled"), 60)}]({item["html_url"]})**\\\n'
             f'<sub>[{repo}](https://github.com/{repo})</sub>'
@@ -156,17 +158,10 @@ def main() -> int:
         print(f"Error: {tpl} not found.", file=sys.stderr)
         return 1
 
-    user = fetch(f"/users/{username}", token)
-    if not user:
-        print(f"Error: Could not fetch user data for {username}.", file=sys.stderr)
-        return 1
-
     print(f"Generating README for {username}...")
 
-    name = (user.get("name") or username).split()[0]
     content = tpl.read_text(encoding="utf-8")
     for key, val in {
-        "{{USER_NAME}}":       name,
         "{{USER_LOGIN}}":      username,
         "{{WORKING_ON}}":      active_projects(username, token),
         "{{LATEST_PROJECTS}}": latest_repos(username, token),
