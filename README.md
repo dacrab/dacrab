@@ -10,7 +10,7 @@
 
 ### Stack
 
-<div align="center"><img src="https://skillicons.dev/icons?i=ts,svelte,kotlin,go,cs,css,unity,bash" alt="Languages" /></div>
+<div align="center"><img src="https://skillicons.dev/icons?i=ts,kotlin,svelte,go,cs,css,unity,bash" alt="Languages" /></div>
 
 ---
 
@@ -72,7 +72,7 @@ A high-performance Reddit Gallery Downloader written in Go (Golang). Streams…
 
 PARDUS — An avant-garde natural wine project landing page. Brutalist editorial, GSAP + Lenis,…
 
-**[portlane](https://github.com/dacrab/portlane)**&nbsp; ![](https://img.shields.io/badge/Svelte-5865F2?style=flat-square&labelColor=0d0d1a)
+**[portlane](https://github.com/dacrab/portlane)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a)
 
 A clean, modern client portal for freelancers and studios — projects, time tracking, and…
 
@@ -103,11 +103,11 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 
 ### Recently Starred
 
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,626-555?style=flat-square&labelColor=0d0d1a)
+**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,641-555?style=flat-square&labelColor=0d0d1a)
 
 Morphe Patches
 
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,331-555?style=flat-square&labelColor=0d0d1a)
+**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,343-555?style=flat-square&labelColor=0d0d1a)
 
 morphe patches for twitter and instagram
 
@@ -115,10 +115,10 @@ morphe patches for twitter and instagram
 
 Fedora Workstation | Gnome & Niri setup🐧
 
-**[abusoww/tuxmate](https://github.com/abusoww/tuxmate)**&nbsp; ![](https://img.shields.io/badge/TypeScript-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--1,852-555?style=flat-square&labelColor=0d0d1a)
+**[abusoww/tuxmate](https://github.com/abusoww/tuxmate)**&nbsp; ![](https://img.shields.io/badge/TypeScript-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--1,851-555?style=flat-square&labelColor=0d0d1a)
 
 THE MISSING BULK APP INSTALLER FOR LINUX
 
-**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,331-555?style=flat-square&labelColor=0d0d1a)
+**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,332-555?style=flat-square&labelColor=0d0d1a)
 
 A tool to convert a Wallpaper's color scheme / palette, OCR with VLM's…
