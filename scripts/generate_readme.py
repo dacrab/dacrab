@@ -13,13 +13,33 @@ API = "https://api.github.com"
 # skipped, so this is safe to list optimistically — the section falls back to
 # recent activity for whatever is left over.
 FEATURED = [
+    "fastfetch-config",
+    "craftops",
+    "dacrab.github.io",
+    "dragon-blaze",
     "clubOS",
     "telestash",
-    "craftops",
+]
+
+MORE = [
     "topos",
     "reddit-gallery-dl",
-    "dragon-blaze",
+    "portlane",
+    "fade-in",
 ]
+
+BLURBS = {
+    "clubOS": "POS, bookings, and staff management for clubs and venues.",
+    "telestash": "Android gallery that turns Telegram Saved Messages into unlimited photo storage.",
+    "craftops": "Go CLI that updates Modrinth mods, backs up, and manages Minecraft servers.",
+    "dragon-blaze": "2D action platformer built in Unity with wall jumps, dashes, and four levels.",
+    "dacrab.github.io": "Personal portfolio built with Astro, Tailwind CSS, and GSAP.",
+    "fastfetch-config": "Clean, minimal FastFetch configuration for Linux and Windows.",
+    "topos": "Multi-tenant real estate SaaS with agency sites and a back office.",
+    "reddit-gallery-dl": "Go CLI and web app for downloading Reddit galleries, GIFs, and videos.",
+    "portlane": "Client portal for freelancers with projects, time tracking, and invoices.",
+    "fade-in": "Barbershop booking platform for customers and shop owners.",
+}
 
 def fetch(path: str, token: str):
     url = path if path.startswith("http") else f"{API}{path}"
@@ -86,8 +106,8 @@ def active_projects(username: str, token: str, limit: int = 6) -> str:
         if not name or name in seen:
             return
         seen.add(name)
-        cards.append(card(name, repo["html_url"],
-                          cut(repo.get("description") or "No description", 80),
+        desc = BLURBS.get(name) or cut(repo.get("description") or "No description", 80)
+        cards.append(card(name, repo["html_url"], desc,
                           repo.get("language", ""), repo.get("stargazers_count", 0)))
 
     for name in FEATURED:
@@ -107,17 +127,16 @@ def active_projects(username: str, token: str, limit: int = 6) -> str:
     return "\n\n".join(cards) or "<p><em>No active projects.</em></p>"
 
 
-def latest_repos(username: str, token: str) -> str:
-    repos = fetch(f"/users/{username}/repos?sort=created&direction=desc&per_page=10", token) or []
-    # Skip language-less repos (config/asset dumps) and anything already in
-    # FEATURED, so the two sections never repeat a project.
-    items = [r for r in repos if is_public(r)
-             and r.get("language")
-             and r.get("name") not in FEATURED][:3]
-    return "\n\n".join(card(r["name"], r["html_url"],
-                            cut(r.get("description") or "No description", 100),
-                            r.get("language", ""), r.get("stargazers_count", 0))
-                       for r in items) or "<p><em>No repositories found.</em></p>"
+def more_projects(username: str, token: str) -> str:
+    cards = []
+    for name in MORE:
+        repo = fetch(f"/repos/{username}/{name}", token)
+        if not is_public(repo):
+            continue
+        desc = BLURBS.get(name) or cut(repo.get("description") or "No description", 100)
+        cards.append(card(repo["name"], repo["html_url"], desc,
+                          repo.get("language", ""), repo.get("stargazers_count", 0)))
+    return "\n\n".join(cards) or "<p><em>No repositories found.</em></p>"
 
 
 def recent_prs(username: str, token: str) -> str:
@@ -130,13 +149,15 @@ def recent_prs(username: str, token: str) -> str:
         parts = item.get("repository_url", "").rstrip("/").rsplit("/", 2)
         if len(parts) < 3: continue
         repo = f"{parts[-2]}/{parts[-1]}"
+        if parts[-2] == username:
+            continue
         is_merged = bool(item.get("pull_request", {}).get("merged_at"))
         state = item.get("state", "open")
         if state == "closed" and not is_merged:
             continue
         b = badge("merged", "5865F2") if is_merged else badge("open", "238636")
         lines.append(
-            f'{b} **[{cut(item.get("title", "Untitled"), 60)}]({item["html_url"]})**\\\n'
+            f'{b} **[{cut(item.get("title", "Untitled"), 120)}]({item["html_url"]})**\\\n'
             f'<sub>[{repo}](https://github.com/{repo})</sub>'
         )
     return "\n\n".join(lines) or "<p><em>No recent pull requests.</em></p>"
@@ -166,7 +187,7 @@ def main() -> int:
     for key, val in {
         "{{USER_LOGIN}}":      username,
         "{{WORKING_ON}}":      active_projects(username, token),
-        "{{LATEST_PROJECTS}}": latest_repos(username, token),
+        "{{MORE_PROJECTS}}":  more_projects(username, token),
         "{{RECENT_PRS}}":      recent_prs(username, token),
     }.items():
         content = content.replace(key, val)

@@ -32,7 +32,7 @@ I build practical web apps, developer tools, and small desktop utilities.
 
 ### More Projects
 
-{{LATEST_PROJECTS}}
+{{MORE_PROJECTS}}
 
 ---
 

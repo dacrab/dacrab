@@ -26,52 +26,53 @@ I build practical web apps, developer tools, and small desktop utilities.
 
 ### Selected Projects
 
-**[clubOS](https://github.com/dacrab/clubOS)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--4-555?style=flat-square&labelColor=0d0d1a)
+**[fastfetch-config](https://github.com/dacrab/fastfetch-config)**&nbsp; ![](https://img.shields.io/badge/stars--71-555?style=flat-square&labelColor=0d0d1a)
 
-Modern POS system for clubs & venues built with SvelteKit, Clerk, Drizzle, and…
-
-**[telestash](https://github.com/dacrab/telestash)**&nbsp; ![](https://img.shields.io/badge/Kotlin-5865F2?style=flat-square&labelColor=0d0d1a)
-
-Google Photos-style gallery that uses Telegram as free, unlimited photo storage
+Clean, minimal FastFetch configuration for Linux and Windows.
 
 **[craftops](https://github.com/dacrab/craftops)**&nbsp; ![](https://img.shields.io/badge/Go-5865F2?style=flat-square&labelColor=0d0d1a)
 
-Go CLI for Minecraft server operations — Modrinth mod updates, backups, and…
+Go CLI that updates Modrinth mods, backs up, and manages Minecraft servers.
 
-**[topos](https://github.com/dacrab/topos)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a)
+**[dacrab.github.io](https://github.com/dacrab/dacrab.github.io)**&nbsp; ![](https://img.shields.io/badge/Astro-5865F2?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2-555?style=flat-square&labelColor=0d0d1a)
 
-High-performance Multi-Tenant SaaS for Real Estate Agencies built with…
-
-**[reddit-gallery-dl](https://github.com/dacrab/reddit-gallery-dl)**&nbsp; ![](https://img.shields.io/badge/Go-5865F2?style=flat-square&labelColor=0d0d1a)
-
-A high-performance Reddit Gallery Downloader written in Go (Golang). Streams…
+Personal portfolio built with Astro, Tailwind CSS, and GSAP.
 
 **[dragon-blaze](https://github.com/dacrab/dragon-blaze)**&nbsp; ![](https://img.shields.io/badge/C%23-5865F2?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5-555?style=flat-square&labelColor=0d0d1a)
 
-2D action platformer built in Unity featuring fluid movement, combat systems,…
+2D action platformer built in Unity with wall jumps, dashes, and four levels.
+
+**[clubOS](https://github.com/dacrab/clubOS)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--4-555?style=flat-square&labelColor=0d0d1a)
+
+POS, bookings, and staff management for clubs and venues.
+
+**[telestash](https://github.com/dacrab/telestash)**&nbsp; ![](https://img.shields.io/badge/Kotlin-5865F2?style=flat-square&labelColor=0d0d1a)
+
+Android gallery that turns Telegram Saved Messages into unlimited photo storage.
 
 ---
 
 ### More Projects
 
-**[pardus](https://github.com/dacrab/pardus)**&nbsp; ![](https://img.shields.io/badge/CSS-5865F2?style=flat-square&labelColor=0d0d1a)
+**[topos](https://github.com/dacrab/topos)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a)
 
-PARDUS — An avant-garde natural wine project landing page. Brutalist editorial, GSAP + Lenis,…
+Multi-tenant real estate SaaS with agency sites and a back office.
+
+**[reddit-gallery-dl](https://github.com/dacrab/reddit-gallery-dl)**&nbsp; ![](https://img.shields.io/badge/Go-5865F2?style=flat-square&labelColor=0d0d1a)
+
+Go CLI and web app for downloading Reddit galleries, GIFs, and videos.
 
 **[portlane](https://github.com/dacrab/portlane)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a)
 
-A clean, modern client portal for freelancers and studios — projects, time tracking, and…
+Client portal for freelancers with projects, time tracking, and invoices.
 
 **[fade-in](https://github.com/dacrab/fade-in)**&nbsp; ![](https://img.shields.io/badge/TypeScript-5865F2?style=flat-square&labelColor=0d0d1a)
 
-Modern barbershop booking platform — TanStack Start + Convex + React
+Barbershop booking platform for customers and shop owners.
 
 ---
 
 ### Open Source
 
-![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[fix(services,compositor,ui): audit follow-ups — reconnect…](https://github.com/MalpenZibo/ashell/pull/1202)**\
+![](https://img.shields.io/badge/open-238636?style=flat-square&labelColor=0d0d1a) **[fix(services,compositor,ui): audit follow-ups — reconnect dead services, restart compositors, bound untrusted sizes](https://github.com/MalpenZibo/ashell/pull/1202)**\
 <sub>[MalpenZibo/ashell](https://github.com/MalpenZibo/ashell)</sub>
-
-![](https://img.shields.io/badge/merged-5865F2?style=flat-square&labelColor=0d0d1a) **[fix(auth): replace Clerk with Neon Auth so sign-in works…](https://github.com/dacrab/feedbackflow-ai/pull/93)**\
-<sub>[dacrab/feedbackflow-ai](https://github.com/dacrab/feedbackflow-ai)</sub>
