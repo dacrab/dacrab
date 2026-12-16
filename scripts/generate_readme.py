@@ -7,7 +7,6 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 
 API = "https://api.github.com"
-ICONS = "https://skillicons.dev/icons"
 
 # Curated showcase order. Anything private, archived, forked or missing is
 # skipped, so this is safe to list optimistically — the section falls back to
@@ -20,16 +19,6 @@ FEATURED = [
     "reddit-gallery-dl",
     "dragon-blaze",
 ]
-
-LANG_ICONS = {
-    "C": "c", "C#": "cs", "C++": "cpp", "CSS": "css", "Dart": "dart",
-    "Go": "go", "HTML": "html", "Java": "java", "JavaScript": "javascript",
-    "Kotlin": "kotlin", "Lua": "lua", "PHP": "php", "Python": "python",
-    "Ruby": "ruby", "Rust": "rust", "Sass": "sass", "SCSS": "sass",
-    "ShaderLab": "unity", "Shell": "bash", "Svelte": "svelte",
-    "Swift": "swift", "TypeScript": "ts", "Vue": "vue",
-}
-
 
 def fetch(path: str, token: str):
     url = path if path.startswith("http") else f"{API}{path}"
@@ -79,25 +68,6 @@ def card(name: str, url: str, desc: str, lang: str = "", stars: int = 0,
 
 
 # --- Section builders ---
-
-def top_languages(username: str, token: str) -> str:
-    repos, page = [], 1
-    while len(repos) < 50:
-        batch = fetch(f"/users/{username}/repos?sort=updated&per_page=100&page={page}", token)
-        if not batch: break
-        repos += [r for r in batch if is_public(r)]
-        if len(batch) < 100: break
-        page += 1
-
-    counts: dict[str, int] = {}
-    for repo in repos[:50]:
-        for lang, n in (fetch(f"/repos/{repo['full_name']}/languages", token) or {}).items():
-            counts[lang] = counts.get(lang, 0) + n
-
-    icons = [LANG_ICONS[l] for l, _ in sorted(counts.items(), key=lambda x: -x[1]) if l in LANG_ICONS][:8]
-    return f'<div align="center"><img src="{ICONS}?i={",".join(icons)}" alt="Languages" /></div>' if icons \
-        else "<p>No language data.</p>"
-
 
 def active_projects(username: str, token: str, limit: int = 6) -> str:
     """Show curated work first, then whatever was pushed to recently.
@@ -168,14 +138,6 @@ def recent_prs(username: str, token: str) -> str:
     return "\n\n".join(lines) or "<p><em>No recent pull requests.</em></p>"
 
 
-def recent_stars(username: str, token: str) -> str:
-    items = fetch(f"/users/{username}/starred?sort=created&direction=desc&per_page=5", token) or []
-    return "\n\n".join(card(s.get("full_name", "?"), s.get("html_url", ""),
-                            cut(s.get("description") or "No description", 80),
-                            s.get("language", ""), s.get("stargazers_count", 0), "555")
-                       for s in items) or "<p><em>No recent stars.</em></p>"
-
-
 # --- Main ---
 
 def main() -> int:
@@ -206,11 +168,9 @@ def main() -> int:
     for key, val in {
         "{{USER_NAME}}":       name,
         "{{USER_LOGIN}}":      username,
-        "{{TOP_LANGUAGES}}":   top_languages(username, token),
         "{{WORKING_ON}}":      active_projects(username, token),
         "{{LATEST_PROJECTS}}": latest_repos(username, token),
         "{{RECENT_PRS}}":      recent_prs(username, token),
-        "{{RECENT_STARS}}":    recent_stars(username, token),
     }.items():
         content = content.replace(key, val)
 

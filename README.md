@@ -4,36 +4,18 @@
 
 <p>Full-stack engineer · Based in Greece</p>
 
-</div>
+[dacrab.is-a.dev](https://dacrab.is-a.dev) · [GitHub](https://github.com/dacrab) · [Portfolio source](https://github.com/dacrab/dacrab.github.io)
 
----
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
 
-### Stack
-
-<div align="center"><img src="https://skillicons.dev/icons?i=ts,kotlin,svelte,go,cs,css,unity,bash" alt="Languages" /></div>
-
----
-
-### Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=dacrab&theme=transparent&hide_border=true&border_radius=6&ring=5865F2&fire=5865F2&currStreakLabel=5865F2&sideLabels=888&dates=555" alt="Streak Stats" />
-</div>
-
-<div align="center">
-  <img src="./assets/github-metrics.svg" alt="GitHub Metrics" />
-</div>
-
----
-
-### Contributions
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
-    <img alt="Contribution Graph" src="./assets/snake.svg" />
-  </picture>
 </div>
 
 ---
@@ -98,27 +80,3 @@ Modern barbershop booking platform — TanStack Start + Convex + React
 
 ![](https://img.shields.io/badge/closed-555?style=flat-square&labelColor=0d0d1a) **[docs: index the pages and scripts nothing linked](https://github.com/gerdaroot/Horizon-Offline-Launcher/pull/29)**\
 <sub>[gerdaroot/Horizon-Offline-Launcher](https://github.com/gerdaroot/Horizon-Offline-Launcher)</sub>
-
----
-
-### Recently Starred
-
-**[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--5,648-555?style=flat-square&labelColor=0d0d1a)
-
-Morphe Patches
-
-**[crimera/piko](https://github.com/crimera/piko)**&nbsp; ![](https://img.shields.io/badge/Java-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--6,350-555?style=flat-square&labelColor=0d0d1a)
-
-morphe patches for twitter and instagram
-
-**[EbadShelby/dotfiles](https://github.com/EbadShelby/dotfiles)**&nbsp; ![](https://img.shields.io/badge/Python-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--278-555?style=flat-square&labelColor=0d0d1a)
-
-Fedora Workstation | Gnome & Niri setup🐧
-
-**[abusoww/tuxmate](https://github.com/abusoww/tuxmate)**&nbsp; ![](https://img.shields.io/badge/TypeScript-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--1,852-555?style=flat-square&labelColor=0d0d1a)
-
-THE MISSING BULK APP INSTALLER FOR LINUX
-
-**[Achno/gowall](https://github.com/Achno/gowall)**&nbsp; ![](https://img.shields.io/badge/Go-555?style=flat-square&labelColor=0d0d1a) ![](https://img.shields.io/badge/stars--2,333-555?style=flat-square&labelColor=0d0d1a)
-
-A tool to convert a Wallpaper's color scheme / palette, OCR with VLM's…

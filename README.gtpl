@@ -4,36 +4,18 @@
 
 <p>Full-stack engineer · Based in Greece</p>
 
-</div>
+[dacrab.is-a.dev](https://dacrab.is-a.dev) · [GitHub](https://github.com/dacrab) · [Portfolio source](https://github.com/dacrab/dacrab.github.io)
 
----
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
 
-### Stack
-
-{{TOP_LANGUAGES}}
-
----
-
-### Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user={{USER_LOGIN}}&theme=transparent&hide_border=true&border_radius=6&ring=5865F2&fire=5865F2&currStreakLabel=5865F2&sideLabels=888&dates=555" alt="Streak Stats" />
-</div>
-
-<div align="center">
-  <img src="./assets/github-metrics.svg" alt="GitHub Metrics" />
-</div>
-
----
-
-### Contributions
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
-    <img alt="Contribution Graph" src="./assets/snake.svg" />
-  </picture>
 </div>
 
 ---
@@ -53,9 +35,3 @@
 ### Pull Requests
 
 {{RECENT_PRS}}
-
----
-
-### Recently Starred
-
-{{RECENT_STARS}}
