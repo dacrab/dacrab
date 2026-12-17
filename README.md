@@ -10,7 +10,7 @@ Full-stack web developer in Greece, building practical web apps, developer tools
 
 | Project | About | Stack |
 | :--- | :--- | :--- |
-| [fastfetch-config](https://github.com/dacrab/fastfetch-config) | Clean, minimal FastFetch configuration for Linux and Windows. | Shell · 71 stars |
+| [fastfetch-config](https://github.com/dacrab/fastfetch-config) | Clean, minimal FastFetch configuration for Linux and Windows. | 71 stars |
 | [craftops](https://github.com/dacrab/craftops) | Go CLI that updates Modrinth mods, backs up, and manages Minecraft servers. | Go |
 | [dacrab.github.io](https://github.com/dacrab/dacrab.github.io) | Personal portfolio built with Astro, Tailwind CSS, and GSAP. | Astro · 2 stars |
 | [dragon-blaze](https://github.com/dacrab/dragon-blaze) | 2D action platformer built in Unity with wall jumps, dashes, and four levels. | C# · 5 stars |
