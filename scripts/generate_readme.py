@@ -4,14 +4,11 @@ import json, os, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import URLError
-from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 API = "https://api.github.com"
 
-# Curated showcase order. Anything private, archived, forked or missing is
-# skipped, so this is safe to list optimistically — the section falls back to
-# recent activity for whatever is left over.
+# Missing, private, archived and forked repos are skipped.
 FEATURED = [
     "fastfetch-config",
     "craftops",
@@ -63,7 +60,6 @@ def is_public(repo) -> bool:
 
 
 def cut(text: str, n: int) -> str:
-    """Truncate to n chars, but on a word boundary and with a proper ellipsis."""
     text = " ".join(text.split())
     if len(text) <= n:
         return text
@@ -73,70 +69,29 @@ def cut(text: str, n: int) -> str:
     return head + "…"
 
 
-def badge(label: str, color: str) -> str:
-    text = quote(label.replace(" ", "_").replace("-", "--"), safe="")
-    return f"![](https://img.shields.io/badge/{text}-{color}?style=flat-square&labelColor=0d0d1a)"
+def cell(text: str) -> str:
+    return text.replace("|", "\\|")
 
 
-def card(name: str, url: str, desc: str, lang: str = "", stars: int = 0,
-         lang_color: str = "5865F2") -> str:
-    meta = []
-    if lang:
-        meta.append(badge(lang, lang_color))
-    if stars:
-        meta.append(badge(f"stars-{stars:,}", "555"))
-    meta = (f"&nbsp; {' '.join(meta)}" if meta else "")
-    return f"**[{name}]({url})**{meta}\n\n{desc}"
-
-
-# --- Section builders ---
-
-def active_projects(username: str, token: str, limit: int = 6) -> str:
-    """Show curated work first, then whatever was pushed to recently.
-
-    Recency alone surfaces dotfiles, forks and config repos, which says nothing
-    about the quality of the work — so FEATURED drives the section.
-    """
-    seen, cards = set(), []
-
-    def add(repo):
-        if not is_public(repo):
-            return
-        name = repo.get("name")
-        if not name or name in seen:
-            return
-        seen.add(name)
-        desc = BLURBS.get(name) or cut(repo.get("description") or "No description", 80)
-        cards.append(card(name, repo["html_url"], desc,
-                          repo.get("language", ""), repo.get("stargazers_count", 0)))
-
-    for name in FEATURED:
-        if len(cards) >= limit:
-            break
-        add(fetch(f"/repos/{username}/{name}", token))
-
-    for event in fetch(f"/users/{username}/events?per_page=50", token) or []:
-        if len(cards) >= limit:
-            break
-        if event.get("type") not in {"PushEvent", "PullRequestEvent", "CreateEvent"}:
-            continue
-        name = event.get("repo", {}).get("name", "")
-        if name:
-            add(fetch(f"/repos/{name}", token))
-
-    return "\n\n".join(cards) or "<p><em>No active projects.</em></p>"
-
-
-def more_projects(username: str, token: str) -> str:
-    cards = []
-    for name in MORE:
+def project_table(username: str, token: str, names, blurb_limit: int, empty: str) -> str:
+    rows = []
+    for name in names:
         repo = fetch(f"/repos/{username}/{name}", token)
         if not is_public(repo):
             continue
-        desc = BLURBS.get(name) or cut(repo.get("description") or "No description", 100)
-        cards.append(card(repo["name"], repo["html_url"], desc,
-                          repo.get("language", ""), repo.get("stargazers_count", 0)))
-    return "\n\n".join(cards) or "<p><em>No repositories found.</em></p>"
+        desc = BLURBS.get(name) or cut(repo.get("description") or "No description", blurb_limit)
+        meta = []
+        if repo.get("language"):
+            meta.append(cell(repo["language"]))
+        stars = repo.get("stargazers_count", 0)
+        if stars:
+            meta.append(f"{stars:,} stars")
+        rows.append(
+            f'| [{name}]({repo["html_url"]}) | {cell(desc)} | {" · ".join(meta) or "—"} |'
+        )
+    if not rows:
+        return empty
+    return "| Project | About | Stack |\n| :--- | :--- | :--- |\n" + "\n".join(rows)
 
 
 def recent_prs(username: str, token: str) -> str:
@@ -147,7 +102,8 @@ def recent_prs(username: str, token: str) -> str:
     lines = []
     for item in items:
         parts = item.get("repository_url", "").rstrip("/").rsplit("/", 2)
-        if len(parts) < 3: continue
+        if len(parts) < 3:
+            continue
         repo = f"{parts[-2]}/{parts[-1]}"
         if parts[-2] == username:
             continue
@@ -155,12 +111,12 @@ def recent_prs(username: str, token: str) -> str:
         state = item.get("state", "open")
         if state == "closed" and not is_merged:
             continue
-        b = badge("merged", "5865F2") if is_merged else badge("open", "238636")
+        status = "merged" if is_merged else "open"
         lines.append(
-            f'{b} **[{cut(item.get("title", "Untitled"), 120)}]({item["html_url"]})**\\\n'
-            f'<sub>[{repo}](https://github.com/{repo})</sub>'
+            f'- **[{cut(item.get("title", "Untitled"), 120)}]({item["html_url"]})**'
+            f' — {status} · [{repo}](https://github.com/{repo})'
         )
-    return "\n\n".join(lines) or "<p><em>No recent pull requests.</em></p>"
+    return "\n".join(lines) or "<p><em>No recent pull requests.</em></p>"
 
 
 # --- Main ---
@@ -177,22 +133,18 @@ def main() -> int:
     tpl = root / "README.gtpl"
     out = root / "README.md"
 
-    if not tpl.exists():
-        print(f"Error: {tpl} not found.", file=sys.stderr)
-        return 1
-
     print(f"Generating README for {username}...")
 
-    content = tpl.read_text(encoding="utf-8")
-    for key, val in {
-        "{{USER_LOGIN}}":      username,
-        "{{WORKING_ON}}":      active_projects(username, token),
-        "{{MORE_PROJECTS}}":  more_projects(username, token),
-        "{{RECENT_PRS}}":      recent_prs(username, token),
-    }.items():
-        content = content.replace(key, val)
-
     try:
+        content = tpl.read_text(encoding="utf-8")
+        for key, val in {
+            "{{SELECTED_PROJECTS}}": project_table(username, token, FEATURED, 80,
+                                                   "<p><em>No active projects.</em></p>"),
+            "{{MORE_PROJECTS}}": project_table(username, token, MORE, 100,
+                                               "<p><em>No repositories found.</em></p>"),
+            "{{RECENT_PRS}}": recent_prs(username, token),
+        }.items():
+            content = content.replace(key, val)
         out.write_text(content, encoding="utf-8")
         print(f"Done → {out}")
         return 0
